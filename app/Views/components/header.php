@@ -166,17 +166,20 @@
 
         </li><!-- End Messages Nav -->
 
-        <li class="nav-item dropdown pe-3">
+<li class="nav-item dropdown pe-3">
 
           <a class="nav-link nav-profile d-flex align-items-center pe-0" href="#" data-bs-toggle="dropdown">
-            <img src="assets/img/profile-img.jpg" alt="Profile" class="rounded-circle">
-            <span class="d-none d-md-block dropdown-toggle ps-2"><?= session()->get('username'); ?> (<?= session()->get('role'); ?>)
-          </a><!-- End Profile Iamge Icon -->
-
-          <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow profile">
-            <li class="dropdown-header">
-              <h6>Kevin Anderson</h6>
-              <span>Web Designer</span>
+            <img src="<?= base_url('NiceAdmin/assets/img/pp.jpg'); ?>" alt="Profile" class="rounded-circle">
+            
+            <span class="d-none d-md-block dropdown-toggle ps-2"><?= session()->get('username'); ?> (<?= session()->get('role'); ?>)</span>
+          </a><ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow profile">
+          <li class="dropdown-header d-flex justify-content-center align-items-center">
+              
+              <div class="text-start">
+                <h6 class="mb-0"><?= session()->get('username'); ?></h6>
+                <span style="font-size: 13px;"><?= session()->get('role'); ?></span>
+              </div>
+              
             </li>
             <li>
               <hr class="dropdown-divider">
@@ -217,10 +220,7 @@
                 <i class="bi bi-box-arrow-right"></i>
                 <span>Sign Out</span>
               </a>
-            </li>
-
-          </ul><!-- End Profile Dropdown Items -->
-        </li><!-- End Profile Nav -->
+            </li><!-- End Profile Nav -->
 
       </ul>
     </nav><!-- End Icons Navigation -->
